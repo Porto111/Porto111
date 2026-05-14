@@ -31,5 +31,5 @@ QA Engineer com experiência em testes manuais e automatizados para aplicações
 
 ## Contato
 
-- LinkedIn: linkedin.com/in/guilherme-porto-65823323a
+- LinkedIn: www.linkedin.com/in/guilherme-porto-qa
 - GitHub: github.com/porto111
