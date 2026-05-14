@@ -1,16 +1,35 @@
-## Hi there 👋
+# Guilherme Porto
 
-<!--
-**Porto111/Porto111** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+QA Engineer com experiência em testes manuais e automatizados para aplicações web, mobile e APIs, atuando principalmente em sistemas financeiros.
 
-Here are some ideas to get you started:
+## Tecnologias e Ferramentas
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Cypress
+- Selenium
+- Appium
+- RestAssured
+- Postman
+- Java
+- JavaScript
+- APIs REST
+- BDD
+
+## Experiência
+
+- Automação de testes Web
+- Testes Mobile
+- Automação de APIs
+- Sistemas Financeiros
+- Prevenção a Fraudes
+- Integração Contínua
+
+## Atualmente estudando
+
+- Desenvolvimento Full Stack
+- Estruturação de frameworks de automação
+- Melhoria de pipelines CI/CD
+
+## Contato
+
+- LinkedIn: linkedin.com/in/guilherme-porto-65823323a
+- GitHub: github.com/porto111
